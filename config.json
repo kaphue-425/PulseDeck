@@ -1,0 +1,22 @@
+{
+  "_config_version": 1,
+  "speed":{"label":"下落速度","type":"float","value":1,"min":0.6,"max":2},
+  "offset":{"label":"判定偏移毫秒","type":"int","value":0,"min":-200,"max":200},
+  "volume":{"label":"音乐音量","type":"int","value":80,"min":0,"max":100},
+  "effects":{"label":"按键音效","type":"bool","value":true},
+  "brightness":{"label":"演奏视频亮度","type":"int","value":80,"min":0,"max":100},
+  "laneShade":{"label":"轨道遮罩浓度","type":"int","value":15,"min":0,"max":85},
+  "cheers":{"label":"观众欢呼","type":"bool","value":true},
+  "_crowd":"./crowd.mp3",
+  "_windows":[45,90,145],
+  "_songs":["./songs/bekhauf/track.json","./songs/megitsune/track.json","./songs/shanti/track.json"],
+  "_tracks":[
+    {"id":"sunset","title":"落日巡航","subtitle":"SUNSET DRIVE","audio":null,"video":"./video/sunset.mp4","videoLoop":true,"videoOffsetMs":0,"bpm":100,"duration":24,"drill":1,
+     "charts":{"4":{"level":2,"keys":"DFJK"},"6":{"level":5,"keys":"SDFJKL"}}},
+    {"id":"tide","title":"深蓝潮汐","subtitle":"BLUE TIDE","audio":null,"video":"./video/tide.mp4","videoLoop":true,"videoOffsetMs":0,"bpm":120,"duration":28,"drill":2,
+     "charts":{"4":{"level":4,"keys":"DFJK"},"6":{"level":7,"keys":"SDFJKL"}}},
+    {"id":"orbit","title":"星轨交错","subtitle":"ORBITAL CROSS","audio":null,"video":"./video/orbit.mp4","videoLoop":true,"videoOffsetMs":0,"bpm":150,"duration":32,"drill":3,
+     "charts":{"4":{"level":6,"keys":"DFJK"},"6":{"level":9,"keys":"SDFJKL"}}}
+  ]
+}
+
