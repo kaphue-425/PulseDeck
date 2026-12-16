@@ -10,13 +10,5 @@
   "_crowd":"./crowd.mp3",
   "_windows":[45,90,145],
   "_songs":["./songs/bekhauf/track.json","./songs/megitsune/track.json","./songs/shanti/track.json"],
-  "_tracks":[
-    {"id":"sunset","title":"落日巡航","subtitle":"SUNSET DRIVE","audio":null,"video":"./video/sunset.mp4","videoLoop":true,"videoOffsetMs":0,"bpm":100,"duration":24,"drill":1,
-     "charts":{"4":{"level":2,"keys":"DFJK"},"6":{"level":5,"keys":"SDFJKL"}}},
-    {"id":"tide","title":"深蓝潮汐","subtitle":"BLUE TIDE","audio":null,"video":"./video/tide.mp4","videoLoop":true,"videoOffsetMs":0,"bpm":120,"duration":28,"drill":2,
-     "charts":{"4":{"level":4,"keys":"DFJK"},"6":{"level":7,"keys":"SDFJKL"}}},
-    {"id":"orbit","title":"星轨交错","subtitle":"ORBITAL CROSS","audio":null,"video":"./video/orbit.mp4","videoLoop":true,"videoOffsetMs":0,"bpm":150,"duration":32,"drill":3,
-     "charts":{"4":{"level":6,"keys":"DFJK"},"6":{"level":9,"keys":"SDFJKL"}}}
-  ]
+  "_tracks":[]
 }
-
